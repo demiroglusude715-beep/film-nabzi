@@ -25,6 +25,9 @@ for d in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
   cp "branding/android/mipmap-$d/ic_launcher.png" "android/app/src/main/res/mipmap-$d/ic_launcher.png"
 done
 
+# tflite_flutter eklentisi Java 11, Kotlin 17 hedefliyor; bu uyumsuzluk derlemeyi durdurmasın
+printf '\nkotlin.jvm.target.validation.mode=warning\n' >> android/gradle.properties
+
 echo "Android ayarları tamam:"
 grep -n "minSdk" "$GRADLE"
 grep -n "android:label" "$MANIFEST"
