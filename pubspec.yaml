@@ -1,0 +1,27 @@
+name: film_nabzi
+description: "İngilizce ve Türkçe film yorumları için cihaz üstü (internetsiz) duygu analizi uygulaması."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tflite_flutter: ^0.12.1
+  unorm_dart: ^0.3.3
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model.tflite
+    - assets/vocab.txt
+    - assets/config.json
+    - assets/esleme_testleri.json
